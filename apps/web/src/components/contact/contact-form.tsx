@@ -6,7 +6,7 @@ import { WhatsApp } from "@/components/ui/icons";
 import { categories, getProduct } from "@/content/catalog";
 import { whatsappLink } from "@/content/site";
 
-const field = "h-11 w-full rounded-sm border border-[#cfd4d9] bg-white px-3 text-sm font-normal text-graphite outline-none transition-colors placeholder:text-[#9aa2aa] focus:border-signal-red";
+const field = "h-11 w-full rounded-sm border border-line-strong bg-surface-muted px-3 text-sm font-normal text-ink outline-none transition-colors placeholder:text-steel focus:border-signal-red";
 const label = "grid gap-1.5 text-xs font-semibold text-graphite";
 
 export function ContactForm() {
@@ -70,7 +70,7 @@ export function ContactForm() {
         <WhatsApp className="text-base" /> Enviar pelo WhatsApp
       </button>
       <p className="text-xs leading-5 text-steel">Seus dados não ficam salvos no site. O envio abre uma conversa no WhatsApp oficial da LSQ.</p>
-      <p aria-live="polite" className="text-sm font-medium text-signal-red-strong">{message}</p>
+      <p aria-live="polite" className="text-sm font-medium text-signal-red-text">{message}</p>
     </form>
   );
 }

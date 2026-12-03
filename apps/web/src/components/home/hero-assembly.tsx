@@ -191,7 +191,7 @@ export function HeroAssembly({ children }: { children: ReactNode }) {
 
   return (
     <section aria-label="Apresentação" className="hero-assembly relative" ref={sectionRef}>
-      <div className="hero-assembly__sticky sticky top-[4.5rem] overflow-hidden bg-ink" ref={stickyRef}>
+      <div className="hero-assembly__sticky sticky overflow-hidden" ref={stickyRef}>
         <div aria-hidden="true" className="hero-assembly__stage absolute">
           {/* Fallback sem JS e primeiro paint: mesmo enquadramento do canvas (cover, centralizado). */}
           <picture>

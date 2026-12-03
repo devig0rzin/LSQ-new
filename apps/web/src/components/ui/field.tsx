@@ -30,7 +30,7 @@ export function Field({
         {...props}
       />
       {error ? (
-        <p className="text-sm font-medium text-signal-red-strong" id={`${id}-error`}>
+        <p className="text-sm font-medium text-signal-red-text" id={`${id}-error`}>
           {error}
         </p>
       ) : hint ? (
